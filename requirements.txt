@@ -3,3 +3,4 @@ pandas
 plotly
 openai
 web3
+requests
