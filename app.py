@@ -1,4 +1,5 @@
-import requests
+1  import streamlit as st
+2  import requests
 
 # Lấy lãi suất RWA thật từ DefiLlama - Miễn phí - Không cần key
 def get_rwa_yields():
@@ -17,7 +18,6 @@ def get_rwa_yields():
         return top5
     except:
         return []
-        import streamlit as st
 from ai_appraiser import appraise_bonsai
 from blockchain import mint_rwa_nft
 import json, os
